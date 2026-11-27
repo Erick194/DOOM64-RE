@@ -35,7 +35,7 @@ void R_InitSprites(void);
 void R_InitData (void) // 80023180
 {
     int i;
-    int val;
+    int val = 0;
 
     for(i = 0; i < (5*FINEANGLES/4); i++)
     {
